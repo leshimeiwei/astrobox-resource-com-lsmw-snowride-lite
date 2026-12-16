@@ -1,0 +1,39 @@
+{
+  "item": {
+    "id": "com.lsmw.snowride.lite",
+    "restype": "quick_app",
+    "name": "阿尔托的冒险",
+    "description": "轻点起跳，按住屏幕做后空翻。落在彩旗绳或屋顶上，顺势滑下，再跃过峡谷。一路拾取金币、追回骆马，在工坊升级金币磁铁和护航羽毛。\n\n可逐步解锁 6 位滑手，在 12 幅山景中挑战 36 项旅途目标。想轻松看风景时，打开禅模式即可隐藏里程和金币，失误后会自动继续。\n\n适用于国行 REDMI Watch 6。全程离线，进度保存在手表本地。无广告、内购或试用限制，金币仅通过游玩获得。手表版精简了音频、翼装和追逐等内容。\n\n本作为非官方手表适配版，相关 IP 和美术素材归各自权利人所有，与 AstroBox、小米及其他设备厂商无关。",
+    "preview": [
+      "media/preview/01_flip.jpg",
+      "media/preview/02_flags.jpg",
+      "media/preview/03_roofs.jpg",
+      "media/preview/04_riders.jpg",
+      "media/preview/05_zen.jpg",
+      "media/preview/06_rights.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.2.5",
+      "file_name": "downloads/com.lsmw.snowride.lite.release.0.2.5.rpk",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "0.2.5",
+          "content": "首次上架。支持后空翻、彩旗与屋顶滑行、旅途目标、滑手解锁、工坊升级和禅模式。修复彩旗下方的雪道接缝，改用透明背景的圆形图标。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
